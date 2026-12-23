@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "train_runs": 168,
+  "test_runs": 72,
+  "train_windows": 2688,
+  "test_windows": 1152,
+  "test_fault_prevalence": 0.4296875,
+  "baseline_threshold": 2.978909176613201,
+  "normal_range_baseline": {
+    "precision": 0.9935064935064936,
+    "recall": 0.6181818181818182,
+    "f1": 0.7621419676214197,
+    "average_precision": 0.9243361406278814,
+    "true_negative": 655,
+    "false_positive": 2,
+    "false_negative": 189,
+    "true_positive": 306
+  },
+  "random_forest": {
+    "precision": 0.8964059196617337,
+    "recall": 0.8565656565656565,
+    "f1": 0.8760330578512396,
+    "average_precision": 0.9563864097974287,
+    "true_negative": 608,
+    "false_positive": 49,
+    "false_negative": 71,
+    "true_positive": 424
+  },
+  "recall_by_fault_type": {
+    "voltage_sag": 0.7633136094674556,
+    "excess_ripple": 0.9117647058823529,
+    "thermal_drift": 0.8974358974358975
+  }
+}
